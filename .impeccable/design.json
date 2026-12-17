@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-17T20:04:00+01:00",
+  "title": "Design System: MuseBQ Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "Amber mark",
+        "canonical": "#e49a53",
+        "tonalRamp": [
+          "#332114",
+          "#51351e",
+          "#704727",
+          "#8e5c30",
+          "#ad7140",
+          "#ca8550",
+          "#e49a53",
+          "#f2c99e"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Condensed display",
+        "purpose": "Main title and large portfolio headings."
+      },
+      "body": {
+        "displayName": "Reading text",
+        "purpose": "Descriptions and longer copy."
+      },
+      "label": {
+        "displayName": "Frame labels",
+        "purpose": "Category and project index labels."
+      }
+    },
+    "motion": [
+      {
+        "name": "frame-reveal",
+        "value": "450ms cubic-bezier(0.2, 0.7, 0.2, 1)",
+        "purpose": "Subtle image-scale response to pointer hover."
+      },
+      {
+        "name": "control-transition",
+        "value": "180ms ease",
+        "purpose": "Filter, link, and focus state transitions."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet",
+        "value": "900px"
+      },
+      {
+        "name": "phone",
+        "value": "600px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Filter button",
+      "kind": "chip",
+      "refersTo": "filter-chip",
+      "description": "A category selector with a visible project count.",
+      "html": "<button class=\"ds-filter\" type=\"button\" aria-pressed=\"false\">Fotografia <span>02</span></button>",
+      "css": ".ds-filter { display: inline-flex; min-height: 42px; align-items: center; gap: .65rem; padding: .55rem .8rem; border: 1px solid #373d3d; border-radius: 2px; color: #a4a8a6; background: transparent; cursor: pointer; transition: border-color 180ms ease, color 180ms ease, background-color 180ms ease; } .ds-filter:hover { border-color: #a4a8a6; color: #e8e7e2; } .ds-filter:focus-visible { outline: 2px solid #f2b77f; outline-offset: 4px; } .ds-filter:active { background: #222728; } .ds-filter:disabled { color: #8b9291; cursor: not-allowed; }"
+    },
+    {
+      "name": "Selected filter",
+      "kind": "chip",
+      "refersTo": "filter-chip-active",
+      "description": "The active category, distinguished by amber fill.",
+      "html": "<button class=\"ds-filter-active\" type=\"button\" aria-pressed=\"true\">Tutti <span>20</span></button>",
+      "css": ".ds-filter-active { display: inline-flex; min-height: 42px; align-items: center; gap: .65rem; padding: .55rem .8rem; border: 1px solid #e49a53; border-radius: 2px; color: #111415; background: #e49a53; cursor: pointer; } .ds-filter-active:hover { background: #f2b77f; } .ds-filter-active:focus-visible { outline: 2px solid #f2b77f; outline-offset: 4px; } .ds-filter-active:active { background: #ca8550; } .ds-filter-active:disabled { opacity: .55; cursor: not-allowed; }"
+    },
+    {
+      "name": "Project frame",
+      "kind": "card",
+      "description": "A working image frame that opens the project in a lightbox.",
+      "html": "<button class=\"ds-project-frame\" type=\"button\" aria-label=\"Ingrandisci progetto\"><span class=\"ds-project-image\" aria-hidden=\"true\"></span><span class=\"ds-frame-prompt\">Apri immagine</span></button>",
+      "css": ".ds-project-frame { position: relative; display: block; width: 100%; aspect-ratio: 1.4; overflow: hidden; padding: 0; border: 1px solid #444a49; background: #1a1e1f; cursor: zoom-in; } .ds-project-frame:hover { border-color: #e49a53; } .ds-project-frame:focus-visible { outline: 2px solid #f2b77f; outline-offset: 4px; } .ds-project-frame:active { border-color: #f2b77f; } .ds-project-frame:disabled { cursor: default; } .ds-project-image { display: block; width: 100%; height: 100%; background: #222728; } .ds-frame-prompt { position: absolute; right: 1rem; bottom: 1rem; padding: .45rem .7rem; border: 1px solid #a4a8a6; color: #e8e7e2; background: #111415; }"
+    },
+    {
+      "name": "Frame label",
+      "kind": "custom",
+      "description": "Small amber index and category data below a project image.",
+      "html": "<p class=\"ds-frame-label\"><span>01</span><span>Computer Graphic</span></p>",
+      "css": ".ds-frame-label { display: flex; justify-content: space-between; gap: .8rem; margin: 0; color: #a4a8a6; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-size: .76rem; letter-spacing: .11em; text-transform: uppercase; } .ds-frame-label span:first-child { color: #f2b77f; } .ds-frame-label:hover { color: #e8e7e2; } .ds-frame-label:focus-visible { outline: 2px solid #f2b77f; outline-offset: 4px; } .ds-frame-label:active { color: #f2b77f; }"
+    },
+    {
+      "name": "Navigation link",
+      "kind": "nav",
+      "description": "A direct in-page link in the persistent header.",
+      "html": "<a class=\"ds-nav-link\" href=\"#projects\">Progetti</a>",
+      "css": ".ds-nav-link { color: #a4a8a6; text-decoration: none; text-underline-offset: .22em; transition: color 180ms ease; } .ds-nav-link:hover { color: #f2b77f; } .ds-nav-link:focus-visible { outline: 2px solid #f2b77f; outline-offset: 4px; } .ds-nav-link:active { color: #e49a53; }"
+    },
+    {
+      "name": "Contact link",
+      "kind": "custom",
+      "refersTo": "contact-link",
+      "description": "A clear email action at the close of the portfolio.",
+      "html": "<a class=\"ds-contact-link\" href=\"mailto:mattiabogdanquarta@gmail.com\">Scrivimi via email</a>",
+      "css": ".ds-contact-link { display: inline-block; color: #f2b77f; text-decoration-thickness: 1px; text-underline-offset: .22em; } .ds-contact-link:hover { color: #e8e7e2; } .ds-contact-link:focus-visible { outline: 2px solid #f2b77f; outline-offset: 4px; } .ds-contact-link:active { color: #e49a53; }"
+    },
+    {
+      "name": "Lightbox panel",
+      "kind": "custom",
+      "description": "A focused image viewer with caption and navigation.",
+      "html": "<section class=\"ds-lightbox\"><h2>Project title</h2><p>Project description</p></section>",
+      "css": ".ds-lightbox { display: flex; flex-direction: column; border: 1px solid #373d3d; color: #e8e7e2; background: #1a1e1f; } .ds-lightbox:hover { border-color: #8b9291; } .ds-lightbox:focus-visible { outline: 2px solid #f2b77f; outline-offset: 4px; } .ds-lightbox:active { border-color: #e49a53; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Emulsion Contact Sheet",
+    "overview": "The portfolio treats each artwork as the reason to stay: the image leads, while restrained frame edges and concise captions identify the work without competing with it. The contact-sheet language is functional, organizing a diverse set of projects into a browsable, responsive sequence.\n\nNear-black emulsion, silver-gray surfaces, locally hosted condensed type, and amber frame marks form a consistent visual vocabulary. Artwork remains unaltered and legible; the portfolio's audience and preferred visitor action are repository-based assumptions, not confirmed preferences.",
+    "keyCharacteristics": [
+      "Real project imagery leads a mixed-scale, responsive gallery.",
+      "Frame details organize the work without covering it.",
+      "Amber identifies active controls and small index marks.",
+      "Flat surfaces, fine rules, and visible keyboard focus."
+    ],
+    "rules": [
+      {
+        "name": "The Frame First Rule",
+        "body": "Let the original project image carry the visual weight; its frame must never obscure the artwork.",
+        "section": "colors"
+      },
+      {
+        "name": "The Amber Index Rule",
+        "body": "Reserve amber for active filters, small frame labels, links, and focus states.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do give project artwork priority over decorative frame treatment.",
+      "Do use amber (#e49a53) for active filters and small index marks.",
+      "Do keep the project gallery usable at desktop, tablet, and phone widths.",
+      "Do preserve a visible focus ring and reduced-motion support."
+    ],
+    "donts": [
+      "Don't recolor or cover the original project artwork.",
+      "Don't add shadows or rounded card shells to the flat frame system.",
+      "Don't use amber as a large decorative background or long body-copy color.",
+      "Don't hide project errors behind a success-shaped placeholder."
+    ]
+  }
+}

@@ -1,158 +1,206 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="it">
-
-<head>
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description"
-        content="Portfolio professionale di MuseBQ - Grafico Creativo specializzato in Computer Graphic, Logo Design, Fotografia e Tipografia">
-    <meta name="keywords" content="grafica, portfolio, design, computer graphic, logo, fotografia, tipografia">
-    <meta name="author" content="MuseBQ">
+    <meta
+      name="description"
+      content="Portfolio professionale di MuseBQ - Grafico Creativo specializzato in Computer Graphic, Logo Design, Fotografia e Tipografia"
+    />
+    <meta
+      name="keywords"
+      content="grafica, portfolio, design, computer graphic, logo, fotografia, tipografia"
+    />
+    <meta name="author" content="MuseBQ" />
+    <meta name="theme-color" content="#111415" />
     <title>MuseBQ - Portfolio Grafico Creativo</title>
-
-    <!-- Preload critico -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Bebas+Neue&family=Montserrat:wght@400;500;600;700&display=swap"
-        rel="stylesheet">
-
-    <!-- CSS -->
+      rel="preload"
+      href="assets/fonts/barlow-condensed-600-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="icon" href="images/favicon (1).png" type="image/png" />
+  </head>
 
-    <!-- Favicon -->
-    <link rel="icon" href="/images/favicon (1).png" loading="lazy" type="image/png">
-</head>
+  <body>
+    <a class="skip-link" href="#projects">Salta ai progetti</a>
 
-<body>
-    <!-- Header -->
-    <header role="banner">
-        <div class="container">
-            <div class="header-content">
-                <div class="logo-title-wrapper">
-                    <div class="logo-container">
-                        <div class="logo-img"><img src="images/logo-p-4.png" loading="lazy" alt="Logo MuseBQ" id="logoClickable"
-                            width="150" height="180" /></div>
-                        <div class="logo-hover-effect" aria-hidden="true"></div>
-                    </div>
-                    <div class="title-container">
-                        <h1 class="logo-title">Portfolio Creativo</h1>
-                        <p class="subtitle">Esplora il mondo del design attraverso i miei progetti</p>
-                    </div>
-                </div>
-
-                <!-- Modale -->
-                <div id="logoModal" class="modal" role="dialog" aria-labelledby="modalTitle" aria-hidden="true">
-                    <span class="close" role="button" aria-label="Chiudi modale">&times;</span>
-                    <img class="modal-content" id="logoModalImg" alt="Logo MuseBQ ingrandito" />
-                </div>
-
-                <!-- Filtri Categorie -->
-                <nav class="category-filters" role="navigation" aria-label="Filtri portfolio">
-                    <button class="category-btn active" data-category="all" aria-pressed="true">
-                        <span class="btn-icon" aria-hidden="true"><i class="fa-regular fa-images"></i></span>
-                        Tutti i Progetti
-                    </button>
-                    <button class="category-btn" data-category="computer-graphic" aria-pressed="false">
-                        <span class="btn-icon" aria-hidden="true"><i class="fa-regular fa-object-group"></i></span>
-                        Computer Graphic
-                    </button>
-                    <button class="category-btn" data-category="loghi" aria-pressed="false">
-                        <span class="btn-icon" aria-hidden="true"><i class="fa-regular fa-pen-to-square"></i></span>
-                        Logo Design
-                    </button>
-                    <button class="category-btn" data-category="fotografie" aria-pressed="false">
-                        <span class="btn-icon" aria-hidden="true"><i class="fa-regular fa-image"></i></span>
-                        Fotografia
-                    </button>
-                    <button class="category-btn" data-category="icone" aria-pressed="false">
-                        <span class="btn-icon" aria-hidden="true"><i class="fa-regular fa-circle-dot"></i></span>
-                        Graphic Design
-                    </button>
-                    <button class="category-btn" data-category="poster tipografico" aria-pressed="false">
-                        <span class="btn-icon" aria-hidden="true"><i class="fa-regular fa-a"></i></span>
-                        Tipografia
-                    </button>
-                </nav>
-            </div>
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="brand">
+          <button
+            class="brand-mark"
+            id="logoClickable"
+            type="button"
+            aria-label="Ingrandisci il logo MuseBQ"
+          >
+            <img src="images/logo-p-4.png" alt="" width="36" height="36" />
+          </button>
+          <a class="brand-name" href="#top">MuseBQ</a>
         </div>
+        <nav class="utility-nav" aria-label="Navigazione principale">
+          <a href="#projects">Progetti</a>
+          <a href="#contact">Contatti</a>
+        </nav>
+      </div>
     </header>
 
-    <!-- Main Content -->
-    <main role="main">
-        <section class="category-info" id="category-info" aria-labelledby="categoryInfoTitle">
-            <div class="info-content">
-                <h2 id="categoryInfoTitle">Esplora i miei progetti creativi</h2>
-                <p>Ogni categoria rappresenta una specializzazione diversa con tecniche e approcci unici. Scopri il mio
-                    lavoro attraverso progetti personali e accademici che dimostrano la mia passione per il design.</p>
-            </div>
-        </section>
-
-        <section class="masonry-container" id="masonry-container" role="region" aria-label="Galleria progetti">
-            <!-- Gli elementi Masonry verranno generati dinamicamente con JavaScript -->
-        </section>
-
-        <!-- Loading Indicator -->
-        <div class="loading-indicator" id="loadingIndicator" aria-live="polite" aria-label="Caricamento in corso">
-            <div class="loading-spinner" aria-hidden="true"></div>
-            <p>Caricamento progetti...</p>
+    <main id="top">
+      <section class="work-intro" aria-labelledby="page-title">
+        <div class="intro-copy">
+          <h1 id="page-title">Portfolio <span>Creativo</span></h1>
+          <p class="intro-description">
+            Esplora il mondo del design attraverso i miei progetti.
+          </p>
         </div>
-
-        <!-- Modale per le immagini del portfolio -->
-        <div id="portfolioModal" class="modal portfolio-modal" role="dialog" aria-labelledby="portfolioModalTitle"
-            aria-hidden="true">
-            <div class="modal-container">
-                <span class="close portfolio-close" role="button" aria-label="Chiudi modale">&times;</span>
-                <div class="modal-header">
-                    <h3 id="portfolioModalTitle" class="modal-title"></h3>
-                    <span class="modal-category"></span>
-                </div>
-                <img class="modal-content portfolio-modal-content" id="portfolioModalImg" alt="" />
-                <div class="modal-footer">
-                    <p class="modal-description"></p>
-                </div>
-            </div>
+        <div class="intro-index" aria-hidden="true">
+          <span>Archivio visivo</span>
+          <span class="index-rule"></span>
+          <span id="projectRange">01 — 20</span>
         </div>
+      </section>
+
+      <section class="portfolio-section" id="projects" aria-labelledby="galleryTitle">
+        <div class="gallery-heading">
+          <div>
+            <h2 id="galleryTitle">Tutti i progetti</h2>
+          </div>
+          <p class="gallery-note">Seleziona un'immagine per ingrandirla</p>
+        </div>
+        <p class="gallery-context">
+          Ogni categoria rappresenta una specializzazione diversa con tecniche e approcci unici. Scopri il mio lavoro
+          attraverso progetti personali e accademici che dimostrano la mia passione per il design.
+        </p>
+
+        <nav class="category-filters" aria-label="Filtra i progetti">
+          <button class="category-btn is-active" type="button" data-category="all" aria-pressed="true">
+            <span class="filter-label">Tutti</span>
+            <span class="filter-count" aria-hidden="true">20</span>
+          </button>
+          <button class="category-btn" type="button" data-category="computer-graphic" aria-pressed="false">
+            <span class="filter-label">Computer Graphic</span>
+            <span class="filter-count" aria-hidden="true">0</span>
+          </button>
+          <button class="category-btn" type="button" data-category="loghi" aria-pressed="false">
+            <span class="filter-label">Logo Design</span>
+            <span class="filter-count" aria-hidden="true">0</span>
+          </button>
+          <button class="category-btn" type="button" data-category="fotografie" aria-pressed="false">
+            <span class="filter-label">Fotografia</span>
+            <span class="filter-count" aria-hidden="true">0</span>
+          </button>
+          <button class="category-btn" type="button" data-category="icone" aria-pressed="false">
+            <span class="filter-label">Graphic Design</span>
+            <span class="filter-count" aria-hidden="true">0</span>
+          </button>
+          <button class="category-btn" type="button" data-category="poster tipografico" aria-pressed="false">
+            <span class="filter-label">Tipografia</span>
+            <span class="filter-count" aria-hidden="true">0</span>
+          </button>
+          <button class="category-btn" type="button" data-category="giochi" aria-pressed="false">
+            <span class="filter-label">Giochi</span>
+            <span class="filter-count" aria-hidden="true">0</span>
+          </button>
+        </nav>
+
+        <p class="sr-only" id="filter-announcement" aria-live="polite" aria-atomic="true"></p>
+        <div class="project-grid" id="project-grid" aria-label="Galleria progetti"></div>
+        <p class="loading-indicator" id="loadingIndicator" hidden>Caricamento progetti...</p>
+      </section>
     </main>
 
-    <!-- Footer -->
-    <footer role="contentinfo">
-        <div class="footer-content">
-            <div class="footer-section">
-                <h3>Portfolio Professionale</h3>
-                <p>&copy; 2025 - Tutti i diritti riservati</p>
-            </div>
-
-            <div class="footer-section">
-                <h4>Contatti</h4>
-                <p><a href="mailto:mattiabogdanquarta@gmail.com" aria-label="Invia email a Mattia Bogdan Quarta">Email
-                        professionale</a></p>
-                <p><a href="https://musebq.github.io/portfolio/" aria-label="Visita il portfolio completo">Portfolio
-                        completo</a></p>
-            </div>
-
-            <div class="footer-section">
-                <h4>Seguimi</h4>
-                <div class="social-container">
-                    <a href="https://it.pinterest.com/Muse_bq/" class="pinterest"
-                        aria-label="Visita il profilo Pinterest di MuseBQ" target="_blank" rel="noopener">
-                        <i class="fa-brands fa-pinterest" aria-hidden="true"></i>
-                    </a>
-                    <a href="https://github.com/MuseBQ" class="github" aria-label="Visita il profilo GitHub di MuseBQ"
-                        target="_blank" rel="noopener">
-                        <i class="fa-brands fa-github" aria-hidden="true"></i>
-                    </a>
-                </div>
-            </div>
+    <footer class="site-footer" id="contact">
+      <div class="footer-inner">
+        <div class="footer-intro">
+          <h2>Hai un progetto in mente?</h2>
+          <a class="contact-link" href="mailto:mattiabogdanquarta@gmail.com">
+            Scrivimi via email
+          </a>
         </div>
+        <div class="footer-links">
+          <div class="footer-group">
+            <h3>Contatti</h3>
+            <a href="mailto:mattiabogdanquarta@gmail.com">Email professionale</a>
+            <a href="https://musebq.github.io/portfolio/">Portfolio completo</a>
+          </div>
+          <div class="footer-group">
+            <h3>Seguimi</h3>
+            <a href="https://it.pinterest.com/Muse_bq/" target="_blank" rel="noopener noreferrer">
+              Pinterest
+            </a>
+            <a href="https://github.com/MuseBQ" target="_blank" rel="noopener noreferrer">
+              GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-baseline">
+        <span>MuseBQ</span>
+        <span>&copy; <span id="copyrightYear">2025</span> Tutti i diritti riservati</span>
+      </div>
     </footer>
 
-    <!-- GSAP -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <div
+      class="lightbox"
+      id="portfolioModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="portfolioModalTitle"
+      aria-describedby="portfolioModalDescription"
+      hidden
+    >
+      <div class="lightbox-panel">
+        <div class="lightbox-header">
+          <div>
+            <p class="eyebrow" id="portfolioModalCategory"></p>
+            <h2 id="portfolioModalTitle"></h2>
+          </div>
+          <button class="modal-close" type="button" aria-label="Chiudi immagine">
+            <span aria-hidden="true">&times;</span>
+            <span>Chiudi</span>
+          </button>
+        </div>
+        <div class="lightbox-image-wrap">
+          <img
+            class="lightbox-image"
+            id="portfolioModalImg"
+            src="assets/Computer graphic/Fotoritocco Leone.jpg"
+            alt=""
+          />
+          <p class="lightbox-image-fallback" id="portfolioImageFallback" hidden>
+            Anteprima non disponibile
+          </p>
+        </div>
+        <div class="lightbox-footer">
+          <p id="portfolioModalDescription"></p>
+          <div class="modal-navigation">
+            <button type="button" data-modal-step="-1">Precedente</button>
+            <button type="button" data-modal-step="1">Successiva</button>
+          </div>
+        </div>
+      </div>
+    </div>
 
-    <script src="app.js"></script>
-</body>
+    <div
+      class="lightbox logo-lightbox"
+      id="logoModal"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Logo MuseBQ ingrandito"
+      hidden
+    >
+      <div class="logo-lightbox-panel">
+        <button class="modal-close logo-modal-close" type="button" aria-label="Chiudi logo">
+          <span aria-hidden="true">&times;</span>
+          <span>Chiudi</span>
+        </button>
+        <img id="logoModalImg" src="images/logo-p-4.png" alt="Logo MuseBQ" />
+      </div>
+    </div>
 
+    <script src="app.js" defer></script>
+  </body>
 </html>
