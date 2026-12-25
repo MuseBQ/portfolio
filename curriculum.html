@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Curriculum creativo di MuseBQ: specializzazioni, strumenti e lavori nel design illustrativo."
+    />
+    <meta name="theme-color" content="#f1eee4" />
+    <title>Curriculum - MuseBQ</title>
+    <link rel="preload" href="assets/fonts/barlow-condensed-600-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="images/favicon (1).png" type="image/png" />
+  </head>
+  <body class="curriculum-page">
+    <a class="skip-link" href="#curriculum-content">Salta al curriculum</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="MuseBQ, torna al portfolio">
+          <span class="brand-cut" aria-hidden="true">
+            <img src="images/logo-p-4.png" alt="" width="40" height="40" />
+          </span>
+          <span class="brand-name">MuseBQ</span>
+        </a>
+        <nav class="utility-nav" aria-label="Navigazione principale">
+          <a href="index.html#lavori">Lavori</a>
+          <a href="curriculum.html" aria-current="page">Curriculum</a>
+          <a href="index.html#contatti">Contatti</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="curriculum-content">
+      <section class="cv-hero cv-sheet-wrap" aria-labelledby="cv-title">
+        <div>
+          <h1 id="cv-title">Profilo illustrativo e tecnico.</h1>
+        </div>
+        <div class="cv-hero-actions">
+          <a class="button button-primary" href="#curriculum-content">Visualizza curriculum <span aria-hidden="true">↓</span></a>
+          <button class="button button-secondary" type="button" id="printCv">Stampa / salva PDF <span aria-hidden="true">↗</span></button>
+        </div>
+      </section>
+
+      <section class="cv-page" aria-label="Contenuto del curriculum">
+        <aside class="cv-aside">
+          <h2>MuseBQ</h2>
+          <p>Design grafico, illustrazione, foto editing e sviluppo creativo.</p>
+          <div class="cv-contact">
+            <a href="mailto:mattiabogdanquarta@gmail.com">mattiabogdanquarta@gmail.com</a>
+            <a href="https://github.com/MuseBQ" target="_blank" rel="noopener noreferrer">github.com/MuseBQ</a>
+            <a href="https://it.pinterest.com/Muse_bq/" target="_blank" rel="noopener noreferrer">Pinterest MuseBQ</a>
+          </div>
+        </aside>
+
+        <div class="cv-content">
+          <section class="cv-section" aria-labelledby="profilo-title">
+            <h2 id="profilo-title">Profilo</h2>
+            <div>
+              <p>
+                Creativo orientato alla realizzazione di immagini, identita visive e composizioni
+                adatte a contesti digitali e stampati. Il percorso presenta esperimenti personali
+                e accademici con attenzione a forma, colore, leggibilita e relazione tra soggetto e contesto.
+              </p>
+            </div>
+          </section>
+
+          <section class="cv-section" aria-labelledby="competenze-title">
+            <h2 id="competenze-title">Competenze</h2>
+            <ul class="skill-list">
+              <li>Adobe Photoshop</li>
+              <li>Adobe Illustrator</li>
+              <li>Graphic Design</li>
+              <li>Logo Design</li>
+              <li>Fotografia digitale</li>
+              <li>Composizione tipografica</li>
+              <li>Pre-stampa</li>
+              <li>Game art</li>
+            </ul>
+          </section>
+
+          <section class="cv-section" aria-labelledby="specializzazioni-title">
+            <h2 id="specializzazioni-title">Specializzazioni</h2>
+            <div class="project-index">
+              <article>
+                <h3>Photoshop</h3>
+                <p>Ritocco, composizione, editing tonale e elaborazione fotografica.</p>
+              </article>
+              <article>
+                <h3>Illustrator</h3>
+                <p>Icone, vettori, loghi, copertine e sistemi grafici scalabili.</p>
+              </article>
+              <article>
+                <h3>Tipografia</h3>
+                <p>Poster, caratteri, gerarchie testuali e composizione editoriale.</p>
+              </article>
+              <article>
+                <h3>Stampa e gioco</h3>
+                <p>Prove su carta fotografica e illustrazioni per esperienze ludiche.</p>
+              </article>
+            </div>
+          </section>
+
+          <section class="cv-section" aria-labelledby="progetti-title">
+            <h2 id="progetti-title">Lavori</h2>
+            <div>
+              <p>
+                Collezione di progetti fotografici, identita visive, iconografie, poster,
+                stampe e arte per videogiochi. Le informazioni verificabili sono visibili
+                nella <a href="index.html#lavori">galleria completa</a>.
+              </p>
+              <a class="button button-primary" href="index.html#lavori">Visiona i progetti <span aria-hidden="true">→</span></a>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      document.getElementById("printCv").addEventListener("click", () => window.print());
+    </script>
+  </body>
+</html>

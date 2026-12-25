@@ -21,6 +21,8 @@ Present MuseBQ's creative projects in an explorable portfolio and make it possib
 - Static HTML, CSS, and JavaScript; no server-side behavior is evidenced or required.
 - Preserve the existing Italian-language content and available contact and social links.
 - The games category and external project link are present; local artwork for that project is not available in the repository.
+- Offer a dedicated curriculum page with a printable view and no invented personal data.
+- Organize work into clear discipline sections using existing verified artwork.
 
 ## Brand Commitments
 

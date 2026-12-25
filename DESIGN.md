@@ -1,18 +1,14 @@
 ---
 name: MuseBQ Portfolio
-description: A responsive creative portfolio presented as an emulsion contact sheet.
+description: A responsive illustrated folio presented as a hand-cut print atelier.
 colors:
-  primary: "#e49a53"
-  accent-soft: "#f2b77f"
-  neutral-bg: "#111415"
-  neutral-surface: "#1a1e1f"
-  neutral-text: "#e8e7e2"
-  neutral-muted: "#a4a8a6"
-  dim: "#8b9291"
-  border: "#373d3d"
-  frame-edge: "#444a49"
-  modal-backdrop: "rgba(8, 10, 10, 0.96)"
-  image-stage: "#0c0e0e"
+  paper: "#f1eee4"
+  paper-bright: "#fbfaf5"
+  ink: "#171816"
+  ink-soft: "#52564f"
+  cobalt: "#3155d6"
+  vermilion: "#e64b35"
+  sage: "#b8c8ac"
 typography:
   display:
     fontFamily: "Barlow Condensed, Arial Narrow, sans-serif"
@@ -63,40 +59,38 @@ components:
 
 ## Overview
 
-**Creative North Star: "The Emulsion Contact Sheet"**
+**Creative North Star: "The Illustrated Paper Atelier"**
 
-The portfolio treats each artwork as the reason to stay: the image leads, while restrained frame edges and concise captions identify the work without competing with it. The contact-sheet language is functional, organizing a diverse set of projects into a browsable, responsive sequence.
+The portfolio presents itself as a working illustrator's folio: warm paper, ink rules, cobalt fields and vermilion marks organize real work into readable discipline sections. The artwork leads, while printed tabs and concise captions make exploration feel handled and intentional.
 
-Near-black emulsion, silver-gray surfaces, locally hosted condensed type, and amber frame marks form a consistent visual vocabulary. Artwork remains unaltered and legible; the portfolio's audience and preferred visitor action are repository-based assumptions, not confirmed preferences.
+Near-black ink, warm paper and locally hosted condensed type create a modern illustrated identity. The primary visitor action is to explore the work; the curriculum is available as a direct, secondary route.
 
 **Key Characteristics:**
-- Real project imagery leads a mixed-scale, responsive gallery.
-- Frame details organize the work without covering it.
-- Amber identifies active controls and small index marks.
-- Flat surfaces, fine rules, and visible keyboard focus.
+- Real project imagery leads a varied, responsive gallery.
+- Warm paper and ink rules organize the work like a printed folio.
+- Cobalt identifies active discipline controls and primary actions.
+- Vermilion supplies small printed marks and alert emphasis.
+- Flat surfaces, visible borders and keyboard focus remain primary.
 
 ## Colors
 
-Near-black and silver-gray let colorful artwork lead; amber supplies a focused index and interaction color.
+Warm paper and ink let colorful artwork lead; cobalt and vermilion act as active and index colors.
 
 ### Primary
-- **Amber mark** (#e49a53): Active category controls and small project indices.
-- **Soft amber** (#f2b77f): Display emphasis, labels, links, and focus indicators.
+- **Cobalt** (#3155d6): Active disciplines, primary actions and focus-adjacent emphasis.
+- **Vermilion** (#e64b35): Small printed marks, stamps and selected labels.
 
 ### Neutral
-- **Emulsion black** (#111415): Page ground and header.
-- **Developed charcoal** (#1a1e1f): Modal and raised working surfaces.
-- **Silver text** (#e8e7e2): Main headings and project titles.
-- **Muted silver** (#a4a8a6): Supporting descriptions and inactive navigation.
-- **Dim silver** (#8b9291): Secondary counters and subtle labels.
-- **Frame rule** (#373d3d): Structural dividers and inactive borders.
-- **Frame edge** (#444a49): Project-image border, distinct from structural dividers.
-- **Image stage** (#0c0e0e) and **modal backdrop** (rgba(8, 10, 10, 0.96)): Dark fields that isolate artwork in the lightbox.
+- **Ink** (#171816): Headlines, rules and primary controls.
+- **Ink soft** (#52564f): Supporting text and quiet metadata.
+- **Warm paper** (#f1eee4): Main page ground.
+- **Paper bright** (#fbfaf5): Card, modal and raised working surfaces.
+- **Sage** (#b8c8ac): Illustration fields and calm contrast areas.
 
 ### Named Rules
 **The Frame First Rule.** Let the original project image carry the visual weight; its frame must never obscure the artwork.
 
-**The Amber Index Rule.** Reserve amber for active filters, small frame labels, links, and focus states.
+**The Printed Index Rule.** Reserve cobalt for active disciplines and primary actions; use vermilion for small stamps, project indices and alert emphasis.
 
 ## Typography
 
@@ -126,30 +120,30 @@ Project frames and modal panels use square corners. Filter controls use a restra
 
 ## Components
 
-**Navigation:** A compact sticky header holds the MuseBQ mark and direct links to projects and contact. Links use muted silver at rest and soft amber on hover; keyboard focus is always visible.
+**Navigation:** A compact sticky header holds the MuseBQ mark and direct links to work, curriculum and contact. Links use ink-soft text at rest and cobalt on hover; keyboard focus is always visible.
 
-**Filter buttons:** Category names pair with counts in a horizontal, scrollable strip. Inactive buttons use transparent backgrounds and fine borders; the selected filter uses amber fill with dark text. Hover, active, focus, and pressed states remain distinct.
+**Filter buttons:** Discipline names pair with counts in a horizontal, scrollable strip. Inactive tabs use warm paper surfaces and ink borders; the selected tab uses cobalt fill with paper text. Hover, active and pressed states remain distinct.
 
-**Project frames:** Artwork opens in a keyboard-operable lightbox. Film-edge perforations and a small amber index sit outside the image's essential content. Poster, logo, and icon work uses contained imagery; other projects use a cropped image preview. Missing artwork gets an explicit placeholder.
+**Project frames:** Artwork opens in a keyboard-operable lightbox. Printed paper borders and small vermilion indices sit outside the artwork. Poster, logo and icon work use contained imagery; photographic work uses a deliberate crop. Missing artwork gets an explicit placeholder.
 
-**Lightbox:** A dark full-screen backdrop gives one image focus. The dialog supports close, previous/next, Escape, arrow keys, backdrop click, and trapped keyboard focus.
+**Lightbox:** An ink-black backdrop gives one image focus. The dialog supports close, previous/next, Escape, arrow keys, backdrop click, and trapped keyboard focus.
 
-**Contact links:** Email and social links remain plain, recognizable actions. Links change to soft amber on hover and retain a visible focus ring.
+**Contact links:** Email and social links remain plain, recognizable actions. Links change to cobalt on hover and retain a visible vermilion focus ring.
 
 ## Image Delivery
 
-Six high-resolution photo and composite projects use local WebP derivatives in `assets/optimized`, capped at 2400px on the longest edge. Original project files remain untouched; the first three gallery images load eagerly and the rest load lazily.
+Project imagery is served from the existing local asset folders, with lazy loading for cards after the first row. No external image API or remote font dependency is required.
 
 ## Do's and Don'ts
 
 ### Do:
 - **Do** give project artwork priority over decorative frame treatment.
-- **Do** use amber (#e49a53) for active filters and small index marks.
+- **Do** use cobalt (#3155d6) for active filters and primary actions.
 - **Do** keep the project gallery usable at desktop, tablet, and phone widths.
 - **Do** preserve a visible focus ring and reduced-motion support.
 
 ### Don't:
 - **Don't** recolor or cover the original project artwork.
 - **Don't** add shadows or rounded card shells to the flat frame system.
-- **Don't** use amber as a large decorative background or long body-copy color.
+- **Don't** use vermilion as a large decorative background or long body-copy color.
 - **Don't** hide project errors behind a success-shaped placeholder.
